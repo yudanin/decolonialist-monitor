@@ -1,122 +1,452 @@
 [
   {
-    "title": "Perspectives Southeastern Europe #3: 'International Community' and the Limits of External Intervention",
-    "url": "https://www.boell.de/en/2016/11/16/perspectives-international-community-and-limits-external-intervention",
+    "title": "Запит на поставку води питної очищеної у бутилях у м. Вінниця",
+    "url": "https://www.prostir.ua/?grants=zapyt-na-postavku-vody-pytnoji-ochyschenoji-u-butylyah-u-m-vinnytsya",
+    "snippet": "БФ «Слов’янське серце» запрошує організації та підприємців з доброю репутацією надати фінансову пропозицію на поставку води питної очищеної у бутилях у м. Вінниця в межах проєкту «JOFU: Від гуманітарної допомоги до відновлення – зміцнення соціальної стійкості в Україні», у партнерстві з Plan International Україна та за фінансової підтримки Федерального міністерства економічного співробітництва та розвитку Німеччини. […]",
+    "id": "974cb9a28ba66228",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультант/ка-тренер/ка з фізичної та реабілітаційної медицини (ФРМ) та розвитку моделі реабілітації на рівні громад",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-trenerka-z-fizychnoji-ta-reabilitatsijnoji-medytsyny-frm-ta-rozvytku-modeli-reabilitatsiji-na-rivni-hromad",
+    "snippet": "Momentum Wheels for Humanity в Україні",
+    "id": "ccabd14f64842f62",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер на мультилотову закупівлю обладнання",
+    "url": "https://www.prostir.ua/?grants=tender-na-multylotovu-zakupivlyu-obladnannya",
+    "snippet": "БЛАГОДІЙНА ОРГАНІЗАЦІЯ «БЛАГОДІЙНИЙ ФОНД «НАЦІОНАЛЬНА АГЕНЦІЯ ГУМАНІТАРНОЇ ДОПОМОГИ «ЗДОРОВІ» в рамках реалізації проєкту “Забезпечення безперервності основних медичних послуг для постраждалих від війни громад у Херсонській області” Проєкт CBPF-UKR-26-R-NGO-40972 | Договір про надання субгранту № 06-OCHA-26-27 від 23.10.2026 р., оголошує тендер на закупівлю обладнання,  Дата оголошення про тендер: 21.12.2026 р. Термін подання тендерних пропозицій: 07.01.2027 р.  Дата та […]",
+    "id": "6cb440e724de2ddb",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер на закупівлю комп’ютерної техніки, оргтехніки, мультимедійного обладнання та побутової техніки",
+    "url": "https://www.prostir.ua/?grants=tender-na-zakupivlyu-kompyuternoji-tehniky-orhtehniky-multymedijnoho-obladnannya-ta-pobutovoji-tehniky",
+    "snippet": "Громадська організація «ДЕСЯТЕ КВІТНЯ» в рамках реалізації проєкту «Комплексна екстрена допомога людям, домогосподарствам і громадам, які постраждали від війни в Україні та мають найнагальніші потреби», що реалізується за фінансової підтримки Європейського Союзу через Генеральний директорат Європейської Комісії з питань цивільного захисту населення та гуманітарної допомоги (ECHO) у партнерстві з Представництвом Данської ради у справах біженців […]",
+    "id": "22fd9ac13b2a77fb",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультант/ка із взаємодії з представниками місцевих органів влади",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-iz-vzajemodiji-z-predstavnykamy-mistsevyh-orhaniv-vlady",
+    "snippet": "Momentum Wheels for Humanity (MWH) в Україні",
+    "id": "84d4c409a9c256f0",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультант/ка-тренер/ка з ерготерапії",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-trenerka-z-erhoterapiji",
+    "snippet": "Momentum Wheels for Humanity в Україні",
+    "id": "aebfa8bfa36bd35d",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер на закупівлю постачальника консультаційних та інформаційно-аналітичних послуг (підготовки шарів геопросторових даних)",
+    "url": "https://www.prostir.ua/?grants=tender-na-zakupivlyu-postachalnyka-konsultatsijnyh-ta-informatsijno-analitychnyh-posluh",
+    "snippet": "Громадська організація «Товариство дослідників України» оголошує відкритий тендер на закупівлю постачальника консультаційних та інформаційно-аналітичних послуг в рамках проєкту «Офіс інформаційно-аналітичної підтримки ДСНС», що виконується Громадською організацією «Товариство дослідників України» в межах програми «Посилення протимінної діяльності», що реалізується Фондом Східна Європа в межах гранту Служби ООН з питань протимінної діяльності (UNMAS) за фінансування Уряду Канади через […]",
+    "id": "e505e818b2cc4e0b",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультантка для надання послуг з проведення освітньо-інформаційних онлайн-заходів у межах проєкту",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-dlya-nadannya-posluh-z-provedennya-osvitno-informatsijnyh-onlajn-zahodiv-u-mezhah-projektu",
+    "snippet": "Міжнародний благодійний фонд «Альянс громадського здоров’я»",
+    "id": "ac7bfb7486e18873",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер продовжено: закупівля послуг із заправки та відновлення картриджів",
+    "url": "https://www.prostir.ua/?grants=tender-prodovzheno-zakupivlya-posluh-iz-zapravky-ta-vidnovlennya-kartrydzhiv",
+    "snippet": "ГРОМАДСЬКА ОРГАНІЗАЦІЯ «ДЕСЯТЕ КВІТНЯ» (надалі – Організація) є неприбутковою громадською організацією, діяльність якої спрямована на розвиток громадянського суспільства та розбудову правової держави в Україні. ГРОМАДСЬКА ОРГАНІЗАЦІЯ «ДЕСЯТЕ КВІТНЯ» є партнером Агентства Організації Об’єднаних Націй у справах біженців (UNHCR), проводить діяльність з надання правової та соціальної допомоги біженцям та шукачам притулку, внутрішньо переміщеним особам та особам […]",
+    "id": "17eb95742b5e6bb0",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер із закупівлі обладнання – Зарядна станція – 38 од.",
+    "url": "https://www.prostir.ua/?grants=tender-iz-zakupivli-obladnannya-zaryadna-stantsiya-38-od",
+    "snippet": "БЛАГОДІЙНА ОРГАНІЗАЦІЯ «БЛАГОДІЙНИЙ ФОНД «НАЦІОНАЛЬНА АГЕНЦІЯ ГУМАНІТАРНОЇ ДОПОМОГИ «ЗДОРОВІ» в рамках реалізації проєкту “Забезпечення безперервності основних медичних послуг для постраждалих від війни громад у Херсонській області” Проєкт CBPF-UKR-26-R-NGO-40972 | Договір про надання субгранту № 06-OCHA-26-27 від 23.10.2026 р., оголошує тендер на закупівлю обладнання. Національна агенція ZDOROVI − це українська благодійна гуманітарна організація, яка має 13-річну […]",
+    "id": "defa1a2ceada7064",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Закупівля послуг з підготовки та проведення 4х дводенних тренінгів «Реінтеграція дітей і сімей у громадах: правозахисний підхід, захист прав дитини та міжвідомча взаємодія»",
+    "url": "https://www.prostir.ua/?grants=zakupivlya-posluh-z-pidhotovky-ta-provedennya-4h-dvodennyh-treninhiv-reintehratsiya-ditej-i-simej-u-hromadah-pravozahysnyj-pidhid-zahyst-prav-dytyny-ta-mizhvidomcha-vzajemodiya",
+    "snippet": "Міжнародна благодійна організація «Благодійний фонд «СОС Дитячі Містечка» Україна в рамках проєкту «Посилення спроможності громадянського суспільства для безпечної реінтеграції дітей та сімей, що повернулись в Україну» у Івано-Франківській, Полтавській, Київській, Миколаївській областях (донор — Sida) запрошує до участі в запиті цінових пропозицій на експертних послуг з підготовки та проведення чотирьох дводенних тренінгів на тему «Реінтеграція […]",
+    "id": "6e03ae47caa34363",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультант/ка з координації послуг у громаді",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-z-koordynatsiji-posluh-u-hromadi",
+    "snippet": "Momentum Wheels for Humanity (MWH) в Україні",
+    "id": "bc23724fc176518e",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Спеціаліст/ка з безпеки",
+    "url": "https://www.prostir.ua/?jobs=spetsialistka-z-bezpeky-m-zaporizhzhya-4",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "03bac64c446c6428",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Фахівець/чиня із житлових питань",
+    "url": "https://www.prostir.ua/?jobs=fahivetschynya-iz-zhytlovyh-pytan-zaporizhzhya-dnipro-kryvyj-rih",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "91ef4ac263a7e178",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Реєстратор/ка",
+    "url": "https://www.prostir.ua/?jobs=rejestrator-ka-m-zaporizhzhya-m-dnipro-m-kryvyj-rih",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "e145040aba48d9f1",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Консультант/ка - фахівець/чиня з реабілітації на рівні громади",
+    "url": "https://www.prostir.ua/?jobs=konsultantka-fahivetschynya-z-reabilitatsiji-na-rivni-hromady",
+    "snippet": "Momentum Wheels for Humanity (MWH) в Україні",
+    "id": "f30eae1ce5a4c99d",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Спеціаліст/ка гарячої лінії",
+    "url": "https://www.prostir.ua/?jobs=spetsialist-ka-haryachoji-liniji-m-zaporizhzhya-3",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "1f0edf88b71b0c7d",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Спеціаліст/ка з закупівель",
+    "url": "https://www.prostir.ua/?jobs=spetsialist-ka-z-zakupivel-m-zaporizhzhya-dnipro-kryvyj-rih",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "579a9cf93f2f5242",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Онлайн-зустріч “Справедлива трансформація починається в громаді: участь, партнерство, вплив” для організацій, які працюють у вугільних громадах",
+    "url": "https://www.prostir.ua/event/onlajn-zustrich-spravedlyva-transformatsiya-pochynajetsya-v-hromadi-uchast-partnerstvo-vplyv-dlya-orhanizatsij-yaki-pratsyuyut-u-vuhilnyh-hromadah/",
+    "snippet": "Як громадській організації не просто заявити про проблему в громаді, а стати частиною її вирішення? І як перетворити співпрацю з місцевою владою на реальні проєкти та зміни? Волинський Інститут Права запрошує обговорити це на онлайн-зустрічі “Справедлива трансформація починається в громаді: участь, партнерство, вплив”. Спікерка – Олена Янчишин, проєктна менеджерка Асоціації вугільних громад України та експертка з грантрайтингу. […]",
+    "id": "09d62876af69e492",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Закупівля послуг технічного дизайну/верстки, редакторського опрацювання текстів, розробки макетів та підготовки файлів для друку",
+    "url": "https://www.prostir.ua/?grants=zakupivlya-posluh-tehnichnoho-dyzajnuverstky-redaktorskoho-opratsyuvannya-tekstiv-rozrobky-maketiv-ta-pidhotovky-fajliv-dlya-druku",
+    "snippet": "БФ “Право на Захист” запрошує вас до участі в тендері на закупівлю послуг технічного дизайну/верстки, редакторського опрацювання текстів, розробки макетів та підготовки файлів для друку Формат надання послуг: онлайн Послуга, що закуповується: технічного дизайну/верстки, редакторського опрацювання текстів, розробки макетів та підготовки файлів для друку. Період надання послуг: січень–травень 2027 р. Детальний перелік завдань вказаний у […]",
+    "id": "e02586cecb5560b7",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Супервізор/ка, Родинний Хаб - Звягель",
+    "url": "https://www.prostir.ua/?jobs=supervizorka-rodynnyj-hab-m-zvyahel",
+    "snippet": "Громадська організація «Елеос-Україна»",
+    "id": "dcc10e5b5c86e632",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Перекладачі української жестової мови (УЖМ) м.Вінниця",
+    "url": "https://www.prostir.ua/?grants=perekladachi-ukrajinskoji-zhestovoji-movy-uzhm-m-vinnytsya",
+    "snippet": "UA Mental Help запрошує до співпраці перекладачів/ок української жестової мови (УЖМ) для участі у проєкті, спрямованому на забезпечення доступності послуг у сфері психічного здоров’я для людей з порушеннями слуху. Формат співпраці: Послуги надаються у м.Вінниця. Основні обов’язки: Переклад з української мови на українську жестову мову та навпаки. Переклад робочих зустрічей, співбесід, психоедукаційних вебінарів, груп підтримки та інших заходів проєкту. За потреби — переклад матеріалів українсько",
+    "id": "6412f236f157a88c",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Юрист/ка мобільної бригади",
+    "url": "https://www.prostir.ua/?jobs=yurystka-mobilnoji-bryhady-rodynnyj-hab-m-zvyahel",
+    "snippet": "Громадська організація «Елеос-Україна»",
+    "id": "f3814c3d4615bc55",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер на друк посібника",
+    "url": "https://www.prostir.ua/?grants=tender-na-druk-posibnyka",
+    "snippet": "Громадська організація “Психологічна підтримка та реабілітація “Вільний Вибір” працює у сфері надання психологічної підтримки ветеранам, ветеранкам та їхнім близьким з 2015 року. Ми надаємо індивідуальну та групову психологічну підтримку ветеранам, захисникам та членам їхніх сімей.  У межах реалізації проєкту організація оголошує тендер на закупівлю послуг із друку одного методичного посібника загальним тиражем 1000 примірників. Технічні […]",
+    "id": "37c946c6131561a7",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Тендер на закупівлю послуг із забезпечення розробки, виготовлення та облаштування виставкового стенда для представлення організації під час міжнародної конференції «Ukraine Recovery Conference 2027» у м. Таллінн, Естонія",
+    "url": "https://www.prostir.ua/?grants=tender-na-zakupivlyu-posluh-iz-zabezpechennya-rozrobky-vyhotovlennya-ta-oblashtuvannya-vystavkovoho-stenda-dlya-predstavlennya-orhanizatsiji-pid-chas-mizhnarodnoji-konferentsiji-ukraine-recovery-conf",
+    "snippet": "Благодійна організація «Благодійний фонд «Клуб Добродіїв» оголошує тендер на закупівлю послуг із забезпечення розробки, виготовлення та облаштування виставкового стенда для представлення організації під час міжнародної конференції «Ukraine Recovery Conference 2027» у м. Таллінн, Естонія. Закупівля здійснюється в межах проєкту «Ukraine Recovery Conference 2027», що реалізується організацією в Україні за підтримки Фонду ООН у галузі народонаселення […]",
+    "id": "a0d499f738b171d5",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Соціальний/а працівник/ця мобільної бригади, Родинний Хаб",
+    "url": "https://www.prostir.ua/?jobs=sotsialnyj-pratsivnyktsya-mobilnoji-bryhady-rodynnyj-hab-m-zvyahel",
+    "snippet": "Громадська організація «Елеос-Україна»",
+    "id": "1971aa3910522876",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Комунікаційний/а менеджер/ка",
+    "url": "https://www.prostir.ua/?jobs=komunikatsijnyj-na-menedzher-ka-m-zaporizhzhya-dnipro-kryvyj-rih",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "0024c9d8e577e899",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Фахівець/чиня з інформаційних технологій",
+    "url": "https://www.prostir.ua/?jobs=fahivets-chynya-z-informatsijnyh-tehnolohij-m-zaporizhzhya",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "528d162df2a5ab16",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Психолог/иня мобільної бригади",
+    "url": "https://www.prostir.ua/?jobs=psyholohynya-mobilnoji-bryhady-rodynnyj-hab-m-zvyahel",
+    "snippet": "Громадська організація «Елеос-Україна»",
+    "id": "174ceaf124b504da",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Фінансовий/а асистент/ка",
+    "url": "https://www.prostir.ua/?jobs=finansovyj-va-asystent-ka-m-zaporizhzhya-4",
+    "snippet": "БО “Благодійний фонд Посмішка ЮА”",
+    "id": "18c583186e4b7cc5",
+    "source_id": "prostir-grants",
+    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Another Year at CESS",
+    "url": "https://centraleurasia.org/news/another-year-at-cess/",
     "snippet": "",
-    "id": "ce2845eece4ef42b",
-    "source_id": "boell-calls",
-    "source_name": "Heinrich-Böll-Stiftung — news, calls, scholarships",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Climate Justice: The international momentum towards climate litigation",
-    "url": "https://www.boell.de/en/2016/11/15/climate-justice-international-momentum-towards-climate-litigation",
-    "snippet": "",
-    "id": "35f780e28f9103da",
-    "source_id": "boell-calls",
-    "source_name": "Heinrich-Böll-Stiftung — news, calls, scholarships",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Julie-Anne Richards",
-    "url": "https://www.boell.de/en/person/julie-anne-richards",
-    "snippet": "",
-    "id": "35708adb2545fa84",
-    "source_id": "boell-calls",
-    "source_name": "Heinrich-Böll-Stiftung — news, calls, scholarships",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Відкритий тендер на закупівлю системи пошуку вразливостей Tenable Security Center (TSC-500)",
-    "url": "https://www.prostir.ua/?grants=vidkrytyj-tender-na-zakupivlyu-systemy-poshuku-vrazlyvostej-tenable-security-center-tsc-500",
-    "snippet": "Громадська спілка «Фонд підтримки реформ в Україні» (далі – ГС «ФПРУ») оголошує відкритий тендер на закупівлю системи пошуку вразливостей Tenable Security Center (TSC-500) або еквівалента відповідно до технічного завдання, наведеного в Додатку 1, для проєкту «Цифрова трансформація надання послуг ветеранам». Проєкт реалізується за підтримки Федерального міністерства оборони Німеччини. Кінцевий користувач – Міністерство у справах ветеранів […]",
-    "id": "311d8b274a06bc51",
-    "source_id": "prostir-grants",
-    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Асистент Finance Officer",
-    "url": "https://www.prostir.ua/?jobs=finansovyja-asystentka-kyjiv-2",
-    "snippet": "ГО \"КримСОС\"",
-    "id": "60b1a5fc945a6676",
-    "source_id": "prostir-grants",
-    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Тендер на розробку бренду та брендбуку для ГО «Центр громадянських ініціатив «Лтава»",
-    "url": "https://www.prostir.ua/?grants=tender-na-rozrobku-brendu-ta-brendbuku-dlya-ho-tsentr-hromadyanskyh-initsiatyv-ltava",
-    "snippet": "Громадська організація «Центр громадянських ініціатив «Лтава» (Полтава) оголошує тендер на закупівлю послуг з розробки бренду організації. Що потрібно зробити: дослідження та стратегічна сесія з командою; платформа бренду: місія, цінності, позиціонування, tone of voice; логотип і логобук; візуальна айдентика та макети носіїв; брендбук, шаблони в Canva та навчання команди. Хто може взяти участь: ФОП, дизайн-студії та […]",
-    "id": "9885ebdddedfbdd3",
-    "source_id": "prostir-grants",
-    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Тендер на закупівлю обладнання для саперів Полтавщини",
-    "url": "https://www.prostir.ua/?grants=tender-na-zakupivlyu-obladnannya-dlya-saperiv-poltavschyny",
-    "snippet": "ГО «Проєктний офіс громад» запрошує Вас взяти участь у конкурсному відборі постачальників для закупівлі обладнання для саперів Полтавщини в межах проєкту «Підвищення безпеки гуманітарного розмінування через готовність фахівців ДСНС надавати екстрену домедичну допомогу при мінно-вибухових травмах і зберігати психологічну стійкість», який реалізується ГО «Проєктний офіс громад» у межах грантової програми «Посилення протимінної діяльності», яка виконується […]",
-    "id": "fca6558d36f99d40",
-    "source_id": "prostir-grants",
-    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Де межа між суспільним інтересом і правом фігурантів розслідувань на приватність? Особливості юридичної експертизи сюжетів від юристки Bihus.Info",
-    "url": "https://www.prostir.ua/?library=de-mezha-mizh-suspilnym-interesom-i-pravom-fihurantiv-rozsliduvan-na-pryvatnist-osoblyvosti-yurydychnoji-ekspertyzy-syuzhetiv-vid-yurystky-bihus-info",
-    "snippet": "Під час розслідувань журналісти часто знаходять інформацію про майно, бізнес і фінансові операції родичів посадовців. Однак сам факт родинного зв’язку не свідчить про приховування активів чи обхід законодавчих обмежень.   Якщо інформація є у відкритому реєстрі, чи означає це, що її можна публікувати?   Як юридично коректно висвітлювати виявлені зв’язки, які обставини варто додатково перевіряти […]",
-    "id": "f6c08c18cf056a66",
-    "source_id": "prostir-grants",
-    "source_name": "Громадський Простір — гранти (Ukrainian-language grants portal)",
-    "type": "funding",
-    "seen_at": 1797770157
-  },
-  {
-    "title": "Book Award – Beatrice Penati",
-    "url": "https://centraleurasia.org/news/book-award-beatrice-penati/",
-    "snippet": "",
-    "id": "18eaf721c8472be9",
+    "id": "3ce82094adb17cb0",
     "source_id": "cess",
     "source_name": "Central Eurasian Studies Society — conferences & news",
     "type": "conference",
-    "seen_at": 1797770157
+    "seen_at": 1797867951
   },
   {
-    "title": "Book Award – Barbara Junisbai",
-    "url": "https://centraleurasia.org/news/book-award-barbara-junisbai/",
-    "snippet": "",
-    "id": "51d430bed0c34aad",
-    "source_id": "cess",
-    "source_name": "Central Eurasian Studies Society — conferences & news",
-    "type": "conference",
-    "seen_at": 1797770157
+    "title": "How tourist growth is testing the North Caucasus",
+    "url": "https://oc-media.org/how-tourist-growth-is-testing-the-north-caucasus/",
+    "snippet": "As tourists flock to the North Caucasus, poor infrastructure, safety lapses, and tensions with locals put the region’s famed hospitality at risk.",
+    "id": "8c2907fb3203fea7",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
   },
   {
-    "title": "Conference: Spring 2027 Tulane German Philosophy Workshop Series",
-    "url": "https://philevents.org/event/show/157817",
+    "title": "Trump administration advances $12 million arms sale to Georgia despite concerns from key lawmakers",
+    "url": "https://oc-media.org/trump-administration-advances-12-million-arms-sale-to-georgia-despite-concerns-from-key-lawmakers/",
+    "snippet": "Representative Joe Wilson claimed there was a danger that US weapons could end up in the hands of China, Russia, and Iran.",
+    "id": "3a8c2e03aa5ddec1",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Former President Kocharyan’s health reportedly declines in jail",
+    "url": "https://oc-media.org/former-president-kocharyans-health-reportedly-declines-in-jail/",
+    "snippet": "The hearing about changing his detention has been delayed until Tuesday.",
+    "id": "a71e30128fbbde4a",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Yerevan schools to increase AI-assisted surveillance after abuse scandal",
+    "url": "https://oc-media.org/yerevan-schools-to-increase-ai-assisted-surveillance-after-abuse-scandal/",
+    "snippet": "Human rights organisations warned earlier that Armenian law does not provide necessary safeguards for data privacy.",
+    "id": "1158440cba7aefa7",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Azerbaijani journalist Natig Javadli, 55, dies in jail of heart attack",
+    "url": "https://oc-media.org/azerbaijani-journalist-natig-javadli-55-dies-in-jail-of-heart-attack/",
+    "snippet": "Javadli had been in detention for more than two years in a case targeting journalists from the independent Azerbaijani outlet Meydan TV.",
+    "id": "9cc0f3e4e5cd63a2",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Tens of thousands march in Tbilisi in support of stray dogs",
+    "url": "https://oc-media.org/tens-of-thousands-march-in-tbilisi-in-support-of-stray-dogs/",
+    "snippet": "Georgia’s new stray dog laws spark backlash across society.",
+    "id": "4e4d996929a3ddb9",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Monday, 21 December 2026",
+    "url": "https://oc-media.org/monday-21-december-2026/",
+    "snippet": "Armenia\n\n * Supporters of former President Robert Kocharyan have warned that his health condition is incompatible with detention after he was transferred to hospital on Sunday. Kocharyan has been in pretrial detention since August 2026 on charges of bribery. On Monday, the court will discuss whether to extend the 72-year-old’s detention.\n * The Interior Ministry has announced that car seats are not mandatory for children over the age of seven. Car seats will still be mandatory for those under se",
+    "id": "05eb0d5d109550c7",
+    "source_id": "oc-media",
+    "source_name": "OC Media (Caucasus, EN — coverage & pitch radar)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Beyond nomadism: Rethinking Mongolia’s relationship with the land",
+    "url": "https://novastan.org/en/environment/mongolia-pastoral-communities-nomadism-conservation/",
+    "snippet": "Beyond nomadism: Rethinking Mongolia’s relationship with the land Mongolia’s pastoral communities are often portrayed as guardians of an ancient nomadic tradition. Anthropologist Sabrina Tosi Cambini challenges this image, exploring how herders navigate environmental change, conservation policies and complex relationships with the land. The post Beyond nomadism: Rethinking Mongolia’s relationship with the land appeared first on Novastan English .",
+    "id": "d3ed18daff098e8a",
+    "source_id": "novastan",
+    "source_name": "Novastan (Central Asia, EN/DE/FR)",
+    "type": "media",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Conference: Philosophical and Technological Reflections on Contemporary Cosmology",
+    "url": "https://philevents.org/event/show/154133",
     "snippet": "",
-    "id": "9e5193c544cc476f",
+    "id": "d1cca516b960d6b4",
     "source_id": "philevents",
     "source_name": "PhilEvents — philosophy CFPs and events",
     "type": "conference",
-    "seen_at": 1797770157
+    "seen_at": 1797867951
   },
   {
-    "title": "Spring 2027 Tulane German Philosophy Workshop Series",
-    "url": "https://philevents.org/search/index?search=true&series=Spring+2027+Tulane+German+Philosophy+Workshop+Series&hostName=Tulane+University",
+    "title": "Institute for Philosophical Research, National Autonomous University of Mexico",
+    "url": "https://philevents.org/search/host/6098",
     "snippet": "",
-    "id": "206adf3cff132cf7",
+    "id": "3c8fe4259acff56d",
     "source_id": "philevents",
     "source_name": "PhilEvents — philosophy CFPs and events",
     "type": "conference",
-    "seen_at": 1797770157
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Conference: Collective Agency in Classical and Continental Philosophy (Vilnius, 2027)",
+    "url": "https://philevents.org/event/show/146677",
+    "snippet": "",
+    "id": "f60a6eb81018f272",
+    "source_id": "philevents",
+    "source_name": "PhilEvents — philosophy CFPs and events",
+    "type": "conference",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Vilnius University",
+    "url": "https://philevents.org/search/host/2888",
+    "snippet": "",
+    "id": "bb28aa571a4f50ef",
+    "source_id": "philevents",
+    "source_name": "PhilEvents — philosophy CFPs and events",
+    "type": "conference",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "https://meta.wikimedia.org/w/index.php?title=Grants:Start&oldid=31441211",
+    "url": "https://meta.wikimedia.org/w/index.php?title=Grants:Start&oldid=31441211",
+    "snippet": "",
+    "id": "4293bfa7321785ae",
+    "source_id": "wikimedia-grants",
+    "source_name": "Wikimedia Foundation — grants programs",
+    "type": "funding",
+    "seen_at": 1797867951
+  },
+  {
+    "title": "Germany’s exceptional responsibility for Ukraine",
+    "url": "https://neweasterneurope.eu/2026/12/21/germanys-exceptional-responsibility-for-ukraine/",
+    "snippet": "The crimes of the SS and Wehrmacht against millions of Ukrainians in 1941–44 give Germany a special obligation towards Ukraine. This makes the pseudo-pacifist campaign of some German politicians and intellectuals to reduce or end support for Ukraine’s self-defence not only strategically misguided but also historically oblivious and irresponsible. Artykuł Germany’s exceptional responsibility for Ukraine pochodzi z serwisu New Eastern Europe .",
+    "id": "d132de69e08f47c5",
+    "source_id": "newlines-eurasia",
+    "source_name": "New Eastern Europe — latest (pitch-angle radar)",
+    "type": "media",
+    "seen_at": 1797867951
   }
 ]
